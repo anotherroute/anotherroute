@@ -13,3 +13,8 @@ Another route is here.
 
 ## Contact
 Discord: `anotherroute`
+
+---
+
+**Credits**<br>
+- I used [this illustration](https://x.com/sa__mhe/status/2078111851360223440) for my icon.
