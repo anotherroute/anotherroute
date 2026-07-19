@@ -1,16 +1,15 @@
-## Hi there 👋
+Another route is here.
 
-<!--
-**anotherroute/anotherroute** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About me
+- A student from Japan 🇯🇵
+- Enjoying some FPS Games, Gacha Games (ZZZ is my fav game ❤️‍🔥)
+- I love the web.
+- I'm using CachyOS for my desktop, Ubuntu for my home server, and Debian for my cloud server.
 
-Here are some ideas to get you started:
+## Skills
+- Read/write TypeScript (or JavaScript)
+- Have knowledge of GNU/Linux
+- Create a website
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Contact
+Discord: `anotherroute`
