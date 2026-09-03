@@ -1,3 +1,15 @@
+> **移行のお知らせ / Repository moved**
+>
+> このリポジトリは GitLab に移行しました。今後の開発は以下で行われます。
+> This repository has moved to GitLab. Future development happens at:
+>
+> https://gitlab.com/another_route/another_route
+>
+> このリポジトリはアーカイブされ、読み取り専用となります。
+> This repository is now archived and read-only.
+
+---
+
 Another route is here.
 
 ## About me
